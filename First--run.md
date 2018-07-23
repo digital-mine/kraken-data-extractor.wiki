@@ -1,1 +1,1 @@
-I'll edit soon
+Due to the fact that with the first run of the program "HYSTORICAL_DATA.PY" we are going to download all the trades ever being made at KRAKEN.COM, and build our own database, this procedure will take time, and patience
