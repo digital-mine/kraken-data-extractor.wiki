@@ -4,4 +4,4 @@ Here you can find simple instructions, and tips on how to use this program at be
 
 [FIRST RUN](https://github.com/digital-mine/kraken-data-extractor/wiki/First--run)
 
-[KEEP DATABASE UP TO DATE](https://github.com/digital-mine/kraken-data-extractor/wiki/KEEP-DATABASE-UP-TO-DATE)
+[KEEP DATABASE UP TO DATE](https://github.com/digital-mine/kraken-data-extractor/wiki/Keep-databse-up-to-date)
