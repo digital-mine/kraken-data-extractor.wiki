@@ -4,4 +4,4 @@ In order to do so it is enough to launch the program **_"launcher.py"_**, it wil
 
 Like this the program will work on a different database, and it will minimize the risk to corrupt the main database.
 
-Once the "small" database had reached the number of 300 000 entries or more, the **_"check_double_entries_current.py"_** program will automatically update the main database.
+Once the "small" database has reached the number of 300 000 entries or more, the **_"check_double_entries_current.py"_** program will automatically update the main database.
