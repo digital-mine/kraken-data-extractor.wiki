@@ -11,3 +11,5 @@ The data extractor stores in the database:
 For each single trade ever happened in KRAKEN.COM.
 
 CONCLUSIONS:
+
+[COMING SOON]
